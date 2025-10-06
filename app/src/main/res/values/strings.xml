@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">My Application-MaestroDetalle-Lio</string>
+    <string name="item_image_desc">Imagen del festival</string>
+    <string name="title_activity_item_detail_host">ItemDetailHostActivity</string>
+    <string name="title_item_list">DItems</string>
+    <string name="title_item_detail">Item Detail</string>
+</resources>
